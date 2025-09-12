@@ -409,7 +409,7 @@ spec:
                 - configMapRef:
                     name: peer-pods-cm
                     optional: true
-                image: registry.redhat.io/openshift-sandboxed-containers/osc-rhel9-operator@sha256:f9f5a777cc593383d09333c836f700408e5b2a10b7ccdf94e9b04fd5ba0df3b5
+                image: registry.redhat.io/openshift-sandboxed-containers/osc-rhel9-operator@sha256:4e1c080f99afbe0d0e7497afe3fe6a6e42fce5f43ce83abe64bf8431ff61328c
                 imagePullPolicy: Always
                 name: manager
                 ports:
@@ -482,7 +482,7 @@ spec:
               containers:
               - command:
                 - /metrics-server
-                image: registry.redhat.io/openshift-sandboxed-containers/osc-rhel9-operator@sha256:f9f5a777cc593383d09333c836f700408e5b2a10b7ccdf94e9b04fd5ba0df3b5
+                image: registry.redhat.io/openshift-sandboxed-containers/osc-rhel9-operator@sha256:4e1c080f99afbe0d0e7497afe3fe6a6e42fce5f43ce83abe64bf8431ff61328c
                 name: metrics-server
                 ports:
                 - containerPort: 8091
